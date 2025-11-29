@@ -1,0 +1,64 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+table {
+    margin: 100px auto;
+    position: relative;
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    border-spacing: 10px;
+}
+
+.output {
+    background-color: rgb(60, 60, 60);
+    height: 80px;
+    width: 440px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    padding: 20px;
+    box-sizing: border-box;
+    color: white;
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn {
+    background-color: rgb(60, 60, 60);
+    color: white;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    padding: 20px;
+    font-size: 24px;
+    border: none;
+    cursor: pointer;
+}
+
+#division, #multiplication, #subtraction, #addition, #result {
+    background-color: rgb(238, 157, 9);
+}
+
+#division:hover, #multiplication:hover, #subtraction:hover, #addition:hover, #result:hover {
+    background-color: rgb(248, 193, 74);
+}
+
+button {
+    width: 100%;
+    height: 100%;
+    background: none;
+    border: none;
+    color: inherit;
+    font-size: inherit;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: rgb(91, 91, 91);
+}

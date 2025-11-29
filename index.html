@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+    <title>Calculator</title>
+</head>
+
+<body>
+    <center>
+        <table>
+            <tr>
+                <td id="output" class="output" colspan="4"></td>
+            </tr>
+            <tr>
+                <td class="btn" id="erase"><button onclick="Reset()">AC</button></td>
+                <td class="btn" id="rparentheses"><button onclick="appendToDisplay('(')">(</button></td>
+                <td class="btn" id="lparentheses"><button onclick="appendToDisplay(')')">)</button></td>
+                <td class="btn" id="division"><button onclick="appendToDisplay('/')">/</button></td>
+            </tr>
+            <tr>
+                <td class="btn" id="number"><button onclick="appendToDisplay('7')">7</button></td>
+                <td class="btn" id="number"><button onclick="appendToDisplay('8')">8</button></td>
+                <td class="btn" id="number"><button onclick="appendToDisplay('9')">9</button></td>
+                <td class="btn" id="multiplication"><button onclick="appendToDisplay('x')">x</button></td>
+            </tr>
+            <tr>
+                <td class="btn" id="number"><button onclick="appendToDisplay('4')">4</button></td>
+                <td class="btn" id="number"><button onclick="appendToDisplay('5')">5</button></td>
+                <td class="btn" id="number"><button onclick="appendToDisplay('6')">6</button></td>
+                <td class="btn" id="subtraction"><button onclick="appendToDisplay('-')">-</button></td>
+            </tr>
+            <tr>
+                <td class="btn" id="number"><button onclick="appendToDisplay('1')">1</button></td>
+                <td class="btn" id="number"><button onclick="appendToDisplay('2')">2</button></td>
+                <td class="btn" id="number"><button onclick="appendToDisplay('3')">3</button></td>
+                <td class="btn" id="addition"><button onclick="appendToDisplay('+')">+</button></td>
+            </tr>
+            <tr>
+                <td class="btn" id="power"><button onclick="appendToDisplay('^')">^</button></td>
+                <td class="btn" id="number"><button onclick="appendToDisplay('0')">0</button></td>
+                <td class="btn" id="comma"><button onclick="appendToDisplay(',')">,</button></td>
+                <td class="btn" id="result"><button onclick="calculateResult()">=</button></td>
+            </tr>
+        </table>
+    </center>
+</body>
+
+</html>
